@@ -1,0 +1,2 @@
+Es importante porque permite que las comunidades no dependan de empresas grandes para crear sus propias soluciones. Usando tecnologías abiertas como Node.js, cualquier persona puede aprender, modificar y compartir el código libremente. Esto fomenta el aprendizaje, reduce costos y permite crear herramientas que respondan a las necesidades reales de la comunidad. Además, promueve la soberanía tecnológica y el trabajo colaborativo.
+
